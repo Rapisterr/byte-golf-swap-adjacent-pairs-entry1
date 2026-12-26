@@ -1,2 +1,2 @@
-const file = require('fs').readdirSync('/input')[0];
-require('fs').writeFileSync('/output/' + file.replace('.in', '.out'), require('fs').readFileSync('/input/' + file, 'utf8').replace(/([^\n])([^\n])/gu, '$2$1'));
+const file = require('node:fs').readdirSync('/input')[0];
+require('node:fs').writeFileSync('/output/' + file.replace('.in', '.out'), require('node:fs').readFileSync('/input/' + file, 'utf8').replace(/([^\n])([^\n])/gu, '$2$1'));
