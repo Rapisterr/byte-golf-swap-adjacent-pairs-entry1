@@ -1,3 +1,3 @@
 import fs from 'node:fs';
-const name = fs.globSync('/input/*.in')[0];
-fs.writeFileSync(name.replace('input', 'output').replace('.in', '.out'), fs.readFileSync(name, 'utf8').replace(/([^\n])([^\n])/gu, '$2$1'));
+const [file] = fs.readdirSync('/input');
+fs.writeFileSync('/output/' + file.replace('.in', '.out'), fs.readFileSync('/input/' + file, 'utf-8').replace(/([^\n])([^\n])/gu, '$2$1'));
