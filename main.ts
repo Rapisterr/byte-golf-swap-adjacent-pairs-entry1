@@ -1,4 +1,4 @@
-const fs = require('fs');
-const name = fs.readdirSync('/input')[0];
-const data = fs.readFileSync('/input/' + name, 'utf8');
-fs.writeFileSync('/output/' + name.replace('.in', '.out'), data.replace(/([^\n])([^\n])/gu, '$2$1'));
+const { readdirSync, readFileSync, writeFileSync } = require('fs');
+const name = readdirSync('/input')[0];
+const data = readFileSync('/input/' + name, 'utf8');
+writeFileSync('/output/' + name.replace('.in', '.out'), data.replace(/([^\n])([^\n])/gu, '$2$1'));
