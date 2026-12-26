@@ -1,4 +1,3 @@
-import * as fs from 'fs';
-const name = fs.readdirSync('/input')[0];
-const data = fs.readFileSync('/input/' + name, 'utf8');
-fs.writeFileSync('/output/' + name.replace('.in', '.out'), data.replace(/([^\n])([^\n])/gu, '$2$1'));
+const name = require('fs').readdirSync('/input')[0];
+const data = require('fs').readFileSync('/input/' + name, 'utf8');
+require('fs').writeFileSync('/output/' + name.replace('.in', '.out'), data.replace(/([^\n])([^\n])/gu, '$2$1'));
